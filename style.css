@@ -1,0 +1,55 @@
+*{
+    margin : 0;
+    padding:0;
+    box-sizing: border-box;
+}
+header {
+    
+    background-color: rgb(241, 180, 24);
+    color :#ffffff;
+    text-align :center;
+    padding :20px;
+}
+body{
+    font-family: sans-serif;
+    background-color: #000000;
+    color : #ffffff
+}
+
+.home h2{
+    font-size : 100px;
+    padding :0px 30px;
+    margin-top:5px;
+}
+.home p{
+    font-size :50px;
+    padding :0px 30px;
+    margin-top:auto
+}
+.home #explore-button{
+    margin:30px;
+    width :120px;
+    height :40px;
+    padding : 0px 20px;
+    cursor:pointer;
+    border-radius: 5px;
+    border :1px solid white;
+    background-color:rgb(241, 180, 24) ;
+    color :white;
+    font-weight: bold;
+    border-color: #ffffff
+}
+
+.search-bar {
+    display:flex;
+    gap :10px;
+    margin:20px 0;
+
+}
+.search-bar input{
+    padding :10px;
+    border-radius :3px;
+    border-color :white;
+    border :1px solid white;
+
+}

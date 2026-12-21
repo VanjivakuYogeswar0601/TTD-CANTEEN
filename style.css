@@ -161,3 +161,40 @@ body{
 .addtocart-btn:hover{
     transform: translateY(-5px);
 }
+#cart-section{
+    padding : 30px;
+    margin-top:5px;
+    line-height: 1.4;
+    
+}
+#cart-section h2{
+    color : rgb(241, 180, 24);
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+#cart-count {
+    color :#737070;
+    font-weight: 600;
+    text-align: center;
+    font-size: 25px;
+}
+#cart-items h3{
+    color :#737070;
+    font-weight: 600;
+    text-align: center;
+    font-size: 25px;
+}
+#cart-total h2{
+    color : gray;
+    font-style: italic;
+    font-weight: 600;
+    text-align: center;
+    font-size: 30px;
+}
+#cart-items p{
+    color :#737070;
+    font-weight: 600;
+    text-align: center;
+    font-size: 25px;
+}

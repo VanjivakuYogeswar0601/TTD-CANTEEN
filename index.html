@@ -29,13 +29,68 @@
             </div>
         </section>
         <section class ="home">
-            <h2>Welcome!</h2>
-            <p>Enjoy and explore traditional<br> food items.</p>
+           
+            <div class = "home-content">
+            <h2>Welcome</h2>
+            <p>Enjoy and explore traditional food items.</p>
             <button id = "explore-button">Explore Food</button>
+            </div>
+            
         </section>
-
-        <section class = "popular-foods"
+        <section class = "most-brought">
+            <div class ="most-brought-image">
+                <img src = "images/sambar_rice.png" alt = "Most_Brought">
+            </div>
+            <div class = "most-brought-content">
+                <h2>Our most <span>authentic flavored and popular</span> food item.</h2>
+                
+            </div>
+        </section>
+       <section class = "food-card">
+        <div class = "popular_item">
+            <img src ="images/dosa.jpg" alt = "Dosa">
+            <h3>Masala Dosa</h3>
+            <p>30 Rupee</p>
+            <button class = "addtocart-btn"
+                    data-name ="Masala Dosa"
+                    data-price = "30"  onclick="addToCart()">Add To Cart</button>
+        </div>
+        <div class = "popular_item">
+            <img src = "images/podi_idli.jpg" alt = "Ghee Kaaram idli">
+            <h3>Ghee Podi Idli</h3>
+            <p>40 Rupee</p>
+            <button class = "addtocart-btn"
+                    data-name ="Ghee Podi Idli"
+                    data-price = "40" onclick="addToCart()">Add To Cart</button>
+        </div>
+        <div class = "popular_item">
+            <img src = "images/veg_rice.jpg" alt = "Veg Rice">
+            <h3>Veg Fried Rice</h3>
+            <p>70 Rupee</p>
+            <button class = "addtocart-btn"
+                    data-name ="Veg Fried Rice"
+                    data-price = "70"  onclick="addToCart()">Add To Cart</button>
+        </div>
+        <div class = "popular_item">
+            <img src = "images/ragi_sangati.jpg" alt = "Ragi Sangati">
+            <h3>Ragi Sangati</h3>
+            <p>70 Rupee</p>
+            <button class = "addtocart-btn" 
+                    data-name ="Ragi Sangati"
+                    data-price = "70" onclick="addToCart()">Add To Cart</button>
+        </div>
+       </section>
        
+
+
+    <section id="cart-section">
+    <h2>My Food Cart!</h2>
+    <div id="cart-items">
+        <p>Your cart is empty right now.</p>
+    </div>
+    <p id="cart-count">Items in Cart: 0</p>
+    <h2 id="cart-total">Total: ₹0</h2>
+</section>
     </main>
 
     <script src="script.js"></script>

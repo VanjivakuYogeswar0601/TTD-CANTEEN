@@ -23,15 +23,21 @@ body{
     color :rgb(241, 180, 24);
 }
 .home p{
-    font-size :60px;
+    font-size :70px;
     padding :0px 30px;
     margin-top:auto
 }
+.home img{
+    padding : 0 30px;
+    width:500px;
+    height : 500px;
+
+}
 .home #explore-button{
     margin:30px;
-    width :120px;
-    height :40px;
-    padding : 0px 20px;
+    height : 50px;
+    width : 150px;
+    padding : 0px 25px;
     cursor:pointer;
     border-radius: 5px;
     border :1px solid black;
@@ -63,11 +69,95 @@ body{
     border: none;
     outline: none;
     width : 400px;
-    color : white;
+    color : grey;
 }
 
 .search-bar input::placeholder  {
     color : #737070;
     text-align: center;
     font-size :16px;
+}
+
+.most-brought {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    padding: 30px 30px;
+}
+
+.most-brought-image img {
+    
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.most-brought-content{
+    flex:1;
+    min-width: 0;
+    
+}
+.most-brought-content h2 {
+    font-size: 55px;
+    line-height: 1.4;
+    color: gray;
+}
+.most-brought-content h2 span {
+    font-size: 65px;
+    line-height: 1.4;
+    color: gray;
+}
+
+.food-card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 40px 30px;
+}
+.popular_item {
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.popular_item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.popular_item h3 {
+    font-size: 21px;
+    margin: 15px 0 8px;
+    color: #333333;
+}
+.popular_item p {
+    font-size: 17px;
+    color: rgb(241, 180, 24);
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.popular_item:hover {
+    transform: translateY(-5px);
+}
+.addtocart-btn{
+    background-color:rgb(241, 180, 24) ;
+    color :#ffffff;
+    font-size:16px;
+    font-weight: bold;
+    border-radius:5px;
+    border:none;
+    cursor: pointer;
+    padding : 20px;
+    margin-bottom:10px;
+}
+.addtocart-btn:hover{
+    transform: translateY(-5px);
 }

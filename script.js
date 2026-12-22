@@ -55,3 +55,7 @@ function selectQuantity() {
     document.getElementById("updated-price").innerHTML =
         "Total Price: ₹" + (selectedPrice * quantity);
 }
+
+function closeDialog(){
+    document.getElementById("food-options").style.display="none";
+}

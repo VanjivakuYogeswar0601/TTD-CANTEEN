@@ -80,7 +80,9 @@
                     data-price = "70" onclick="showOptions('Ragi Sangati',70)">Add To Cart</button>
         </div>
         <div id = "food-options">
+            
             <h3 id = "food-name"></h3>
+            
             <p>Select Quantity:</p>
             <input type = "number"
                     id = "quantity-input"
@@ -89,6 +91,7 @@
                     onchange = "selectQuantity()">
                 <p id="selected-quantity">Selected Quantity: 1</p>
                 <p id="updated-price">Total Price: ₹0</p>
+                <button onclick="closeDialog()" class ="close-btn-back">Back</button>
 
         </div>
 

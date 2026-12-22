@@ -207,6 +207,18 @@ body{
     left:50%;
     z-index: 1000;
     height : 200px;
-    
-    
+}
+#food-options .close-btn-back {
+    font-size: 25px;
+    background: none;
+    color: gray;
+    cursor: pointer;
+    float: right;
+    border: none;
+    border-color: white;
+    border-radius: 3px;
+}
+
+#food-options .close-btn-back:hover {
+    transform: translateY(-3px);
 }

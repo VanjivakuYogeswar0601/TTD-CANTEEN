@@ -25,3 +25,33 @@ function checkCart() {
             "Your cart is now Empty!";
     }
 }
+
+
+let quantity = 1;
+let selectedPrice = 0;
+
+function showOptions(foodItemName, price) {
+    alert("Button clicked!");
+    document.getElementById("food-options").style.display = "block";
+
+    document.getElementById("food-name").innerHTML =
+        foodItemName;
+
+    selectedPrice = price;
+    quantity = 1;
+
+    document.getElementById("quantity-input").value = 1;
+
+    document.getElementById("updated-price").innerHTML =
+        "Total Price: ₹" + selectedPrice;
+}
+
+function selectQuantity() {
+    quantity = Number(document.getElementById("quantity-input").value);
+
+    document.getElementById("selected-quantity").innerHTML =
+        "Selected Quantity: " + quantity;
+
+    document.getElementById("updated-price").innerHTML =
+        "Total Price: ₹" + (selectedPrice * quantity);
+}

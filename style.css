@@ -4,7 +4,6 @@
     box-sizing: border-box;
 }
 header {
-    
     background-color: rgb(241, 180, 24);
     color :#ffffff;
     text-align :center;
@@ -31,7 +30,6 @@ body{
     padding : 0 30px;
     width:500px;
     height : 500px;
-
 }
 .home #explore-button{
     margin:30px;
@@ -60,7 +58,6 @@ body{
     padding: 10px;
     border-radius: 50px;
     align-items: center;
-
 }
 .search-bar input{
     padding :10px;
@@ -95,8 +92,7 @@ body{
 }
 .most-brought-content{
     flex:1;
-    min-width: 0;
-    
+    min-width: 0;  
 }
 .most-brought-content h2 {
     font-size: 55px;
@@ -108,7 +104,6 @@ body{
     line-height: 1.4;
     color: gray;
 }
-
 .food-card {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -197,4 +192,21 @@ body{
     font-weight: 600;
     text-align: center;
     font-size: 25px;
+}
+#food-options {
+    display :none;
+    position: fixed;
+    line-height:1.6;
+    transform: translate(-50%, -50%);
+    padding: 30px;
+    background-color: #fff8e6;
+    border: 1px solid rgb(241, 180, 24);
+    width :400px;
+    border-radius: 12px;
+    top :50%;
+    left:50%;
+    z-index: 1000;
+    height : 200px;
+    
+    
 }

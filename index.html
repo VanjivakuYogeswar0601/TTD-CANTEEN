@@ -82,7 +82,6 @@
         <div id = "food-options">
             
             <h3 id = "food-name"></h3>
-            
             <p>Select Quantity:</p>
             <input type = "number"
                     id = "quantity-input"
@@ -91,22 +90,28 @@
                     onchange = "selectQuantity()">
                 <p id="selected-quantity">Selected Quantity: 1</p>
                 <p id="updated-price">Total Price: ₹0</p>
+                <button onclick="confirmFood()">Confirm</button>
                 <button onclick="closeDialog()" class ="close-btn-back">Back</button>
 
         </div>
 
        </section>
        
+       <section id="cart-section">
 
-
-    <!--<section id="cart-section">
     <h2>My Food Cart!</h2>
     <div id="cart-items">
-        <p></p>
+        Hey,Your cart is now Empty!
     </div>
-    <p id="cart-count">Items in Cart: 0</p>
-    <h2 id="cart-total">Total: ₹0</h2>
-</section> -->
+    <p id="cart-count">No of Items in Cart: 0</p>
+    <h2 id="cart-total">Total Price: ₹0</h2>
+    <button onclick="placeOrder()" id="place-order-btn">
+        Place Order
+    </button>
+
+</section>
+
+</section>
     </main>
 
     <script src="script.js"></script>

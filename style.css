@@ -222,3 +222,24 @@ body{
 #food-options .close-btn-back:hover {
     transform: translateY(-3px);
 }
+#place-order-btn {
+    background-color: rgb(241, 180, 24);
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+#place-order-btn:hover {
+    transform: translateY(-3px);
+}
+
+#cart-section #cart-items {
+    font-size: 20px;
+    text-align: center;
+}

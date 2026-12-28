@@ -113,16 +113,3 @@ typewriter
 .typeString("Welcome")
 .pauseFor(1500)
 .start();
-
-
-tsParticles.load({
-    id: "particles",
-    options: {
-        particles: {
-            number: { value: 50 },
-            move: { enable: true, speed: 2 },
-            size: { value: 3 },
-            color: { value: "#6b6a60" }
-        }
-    }
-});

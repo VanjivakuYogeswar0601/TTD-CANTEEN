@@ -7,7 +7,8 @@
     <title>TTD CANTEEN</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
 
 </head>
 <body>
@@ -30,23 +31,23 @@
         <section class ="home">
            <div id = "particles"></div>
             <div class = "home-content">
-            <h2 id = "welcome" class ="animate__animated animate__slideInLeft">Welcome</h2>
-            <p class ="animate__animated animate__slideInRight" animate__slow>Enjoy and explore traditional food items.</p>
+            <h2 id = "welcome">Welcome</h2>
+            <p class ="animate__animated animate__slideInRight animate__slow">Enjoy and explore traditional food items.</p>
             <button id = "explore-button" class ="animate__animated animate__fadeIn animate__delay-1s" >Explore Food</button>
             </div>
             
         </section>
         <section class = "most-brought">
-            <div class ="most-brought-image">
+            <div class ="most-brought-image" data-aos ="zoom-in" data-aos-delay="100">
                 <img src = "images/sambar_rice.png" alt = "Most_Brought">
             </div>
-            <div class = "most-brought-content">
+            <div class = "most-brought-content" data-aos ="fade-left" data-aos-delay ="100" data-aos-duration="1200">
                 <h2>Our most <span>authentic flavored and popular</span> food item.</h2>
                 
             </div>
         </section>
        <section class = "food-card">
-        <div class = "popular_item">
+        <div class = "popular_item" data-aos="fade-up" data-aos-delay="200">
             <img src ="images/dosa.jpg" alt = "Dosa">
             <h3>Masala Dosa</h3>
             <p>30 Rupee</p>
@@ -54,7 +55,7 @@
                     data-name ="Masala Dosa"
                     data-price = "30"  onclick="showOptions('Masala Dosa',30)">Add To Cart</button>
         </div>
-        <div class = "popular_item">
+        <div class = "popular_item" data-aos="fade-up" data-aos-delay="200">
             <img src = "images/podi_idli.jpg" alt = "Ghee Podi idli">
             <h3>Ghee Podi Idli</h3>
             <p>40 Rupee</p>
@@ -62,7 +63,7 @@
                     data-name ="Ghee Podi Idli"
                     data-price = "40" onclick="showOptions('Ghee Podi Idli',40)">Add To Cart</button>
         </div>
-        <div class = "popular_item">
+        <div class = "popular_item" data-aos="fade-up" data-aos-delay="200">
             <img src = "images/veg_rice.jpg" alt = "Veg Rice">
             <h3>Veg Fried Rice</h3>
             <p>70 Rupee</p>
@@ -70,7 +71,7 @@
                     data-name ="Veg Fried Rice"
                     data-price = "70"  onclick="showOptions('Veg Fried Rice',70)">Add To Cart</button>
         </div>
-        <div class = "popular_item">
+        <div class = "popular_item" data-aos="fade-up" data-aos-delay="200">
             <img src = "images/ragi_sangati.jpg" alt = "Ragi Sangati">
             <h3>Ragi Sangati</h3>
             <p>70 Rupee</p>
@@ -78,8 +79,7 @@
                     data-name ="Ragi Sangati"
                     data-price = "70" onclick="showOptions('Ragi Sangati',70)">Add To Cart</button>
         </div>
-        <div id = "food-options">
-            
+        <div id = "food-options" >
             <h3 id = "food-name"></h3>
             <p>Select Quantity:</p>
             <input type = "number"
@@ -96,7 +96,7 @@
 
        </section>
        
-       <section id="cart-section">
+       <section id="cart-section" data-aos="zoom-in" data-aos-delay="200">
 
     <h2>My Food Cart!</h2>
     <div id="cart-items">
@@ -114,8 +114,13 @@
     </main>
 
 <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@tsparticles/engine@4/tsparticles.engine.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@tsparticles/slim@4/tsparticles.slim.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+        duration:1000,
+        once :true
+    });
+</script>
 <script src="script.js"></script>
 </body>
 </html>

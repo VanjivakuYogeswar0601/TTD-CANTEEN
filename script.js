@@ -107,7 +107,8 @@ var welcome = document.getElementById("welcome")
 var typewriter= new Typewriter(welcome,{
     loop:false,
     delay:80,
-    cursor:""
+    cursor:"",
+    pauseFor:(2000)
 });
 typewriter
 .typeString("Welcome")

@@ -6,34 +6,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TTD CANTEEN</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-/>
 
 </head>
 <body>
     <header>
-        <h1>VENGAMAAMBA TTD CANTEEN</h1>
-        <p>Recieve Blessings From Food!</p>
+        <h1 class ="animate__animated animate__fadeInUp">VENGAMAAMBA TTD CANTEEN</h1>
+        <p class = "animate__animated animate__fadeIn animate__slow">Recieve Blessings From Food!</p>
     </header>
     <main>
          <section class = "search-class">
-            <div class = "search-bar">
+            <div class = "search-bar" >
                 <i class="fa-solid fa-search"></i>
                 <input
                 type="text"
                 id ="food-search"
-                placeholder ="Search">
+                placeholder ="Search"
+                class ="animate__animated animate__flipInX">
+                
             </div>
         </section>
         <section class ="home">
-           
+           <div id = "particles"></div>
             <div class = "home-content">
-            <h2>Welcome</h2>
-            <p>Enjoy and explore traditional food items.</p>
-            <button id = "explore-button">Explore Food</button>
+            <h2 id = "welcome">Welcome</h2>
+            <p class ="animate__animated animate__slideInRight" animate__slow>Enjoy and explore traditional food items.</p>
+            <button id = "explore-button" class ="animate__animated animate__fadeIn animate__delay-1s" >Explore Food</button>
             </div>
             
         </section>
@@ -114,6 +113,9 @@
 </section>
     </main>
 
-    <script src="script.js"></script>
+<script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/engine@4/tsparticles.engine.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/slim@4/tsparticles.slim.bundle.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

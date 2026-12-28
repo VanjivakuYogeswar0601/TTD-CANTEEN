@@ -100,3 +100,29 @@ function placeOrder() {
         }
     }
 }
+
+
+
+var welcome = document.getElementById("welcome")
+var typewriter= new Typewriter(welcome,{
+    loop:false,
+    delay:80,
+    cursor:""
+});
+typewriter
+.typeString("Welcome")
+.pauseFor(1500)
+.start();
+
+
+tsParticles.load({
+    id: "particles",
+    options: {
+        particles: {
+            number: { value: 50 },
+            move: { enable: true, speed: 2 },
+            size: { value: 3 },
+            color: { value: "#6b6a60" }
+        }
+    }
+});

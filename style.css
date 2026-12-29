@@ -263,5 +263,7 @@ body{
 
 
 
-
+.hvr-grow {
+    display: inline-block;
+}
 

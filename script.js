@@ -60,7 +60,6 @@ function showOptions(foodItemName, price) {
 
 function selectQuantity() {
     quantity = Number(document.getElementById("quantity-input").value);
-
     document.getElementById("selected-quantity").innerHTML =
         "Selected Quantity: " + quantity;
     document.getElementById("updated-price").innerHTML =
@@ -103,14 +102,14 @@ function placeOrder() {
 
 
 
-var welcome = document.getElementById("welcome")
-var typewriter= new Typewriter(welcome,{
+var title  = document.getElementById("branch-title")
+var typewriter= new Typewriter(title,{
     loop:false,
     delay:80,
     cursor:"",
     pauseFor:(2000)
 });
 typewriter
-.typeString("Welcome")
+.typeString("Tirumala Tirupati Devasthanams!")
 .pauseFor(1500)
 .start();
